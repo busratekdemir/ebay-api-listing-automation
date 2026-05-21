@@ -1,0 +1,409 @@
+[
+  {
+    "id": "1778849243732",
+    "action": "EBAY_CREATE_LISTING",
+    "status": "SUCCESS",
+    "requestData": {
+      "sku": "EBAY-002",
+      "title": "Smart Watch",
+      "description": "Digital smart watch with fitness tracking features.",
+      "price": 89.99,
+      "stock": 10,
+      "imageUrl": "https://example.com/watch.jpg",
+      "category": "Electronics",
+      "shippingProfile": "Standard Shipping",
+      "condition": "New"
+    },
+    "responseData": {
+      "ebayStatus": "CREATED",
+      "ebayListingId": "MOCK-EBAY-1778849243730",
+      "message": "Product listing was created successfully on mock eBay service.",
+      "product": {
+        "sku": "EBAY-002",
+        "title": "Smart Watch",
+        "description": "Digital smart watch with fitness tracking features.",
+        "price": 89.99,
+        "stock": 10,
+        "imageUrl": "https://example.com/watch.jpg",
+        "category": "Electronics",
+        "shippingProfile": "Standard Shipping",
+        "condition": "New"
+      },
+      "createdAt": "2026-05-15T12:47:23.730Z"
+    },
+    "createdAt": "2026-05-15T12:47:23.732Z"
+  },
+  {
+    "id": "1778849286861",
+    "action": "EBAY_UPDATE_LISTING",
+    "status": "SUCCESS",
+    "requestData": {
+      "productId": "2",
+      "updatedData": {
+        "price": 79.99,
+        "stock": 20,
+        "description": "Updated smart watch listing description."
+      }
+    },
+    "responseData": {
+      "ebayStatus": "UPDATED",
+      "ebayListingId": "MOCK-EBAY-2",
+      "message": "Product listing was updated successfully on mock eBay service.",
+      "updatedData": {
+        "price": 79.99,
+        "stock": 20,
+        "description": "Updated smart watch listing description."
+      },
+      "updatedAt": "2026-05-15T12:48:06.858Z"
+    },
+    "createdAt": "2026-05-15T12:48:06.861Z"
+  },
+  {
+    "id": "1778850444644",
+    "action": "CREATE_PRODUCT",
+    "status": "SUCCESS",
+    "requestData": {
+      "id": 1,
+      "sku": "TEST-DELETE-001",
+      "title": "Frontend Test Product",
+      "description": "Created for endpoint verification.",
+      "price": 49.99,
+      "stock": 5,
+      "category": "Test",
+      "shippingProfile": "Standard",
+      "condition": "New",
+      "createdAt": "2026-05-15T13:07:24.644Z",
+      "updatedAt": "2026-05-15T13:07:24.644Z"
+    },
+    "responseData": {
+      "ebayStatus": "CREATED",
+      "ebayListingId": "MOCK-EBAY-1778850444644",
+      "message": "Product listing was created successfully on mock eBay service.",
+      "product": {
+        "id": 1,
+        "sku": "TEST-DELETE-001",
+        "title": "Frontend Test Product",
+        "description": "Created for endpoint verification.",
+        "price": 49.99,
+        "stock": 5,
+        "category": "Test",
+        "shippingProfile": "Standard",
+        "condition": "New",
+        "createdAt": "2026-05-15T13:07:24.644Z",
+        "updatedAt": "2026-05-15T13:07:24.644Z"
+      },
+      "createdAt": "2026-05-15T13:07:24.644Z"
+    },
+    "createdAt": "2026-05-15T13:07:24.644Z"
+  },
+  {
+    "id": "1778850473452",
+    "action": "EBAY_UPDATE_LISTING",
+    "status": "SUCCESS",
+    "requestData": {
+      "productId": "1",
+      "updatedData": {
+        "price": 11.5,
+        "stock": 3
+      }
+    },
+    "responseData": {
+      "ebayStatus": "UPDATED",
+      "ebayListingId": "MOCK-EBAY-1",
+      "message": "Product listing was updated successfully on mock eBay service.",
+      "updatedData": {
+        "price": 11.5,
+        "stock": 3
+      },
+      "updatedAt": "2026-05-15T13:07:53.451Z"
+    },
+    "createdAt": "2026-05-15T13:07:53.452Z"
+  },
+  {
+    "id": "1778850475066",
+    "action": "EBAY_CREATE_LISTING",
+    "status": "SUCCESS",
+    "requestData": {
+      "sku": "EBAY-CHECK-001",
+      "title": "Mock Listing Check",
+      "description": "Existing endpoint check.",
+      "price": 12.5,
+      "stock": 2
+    },
+    "responseData": {
+      "ebayStatus": "CREATED",
+      "ebayListingId": "MOCK-EBAY-1778850475066",
+      "message": "Product listing was created successfully on mock eBay service.",
+      "product": {
+        "sku": "EBAY-CHECK-001",
+        "title": "Mock Listing Check",
+        "description": "Existing endpoint check.",
+        "price": 12.5,
+        "stock": 2
+      },
+      "createdAt": "2026-05-15T13:07:55.066Z"
+    },
+    "createdAt": "2026-05-15T13:07:55.066Z"
+  },
+  {
+    "id": "1778850478732",
+    "action": "UPDATE_PRODUCT",
+    "status": "SUCCESS",
+    "requestData": {
+      "id": 1,
+      "sku": "TEST-DELETE-001",
+      "title": "Frontend Test Product Updated",
+      "description": "Updated from table inputs.",
+      "price": 39.99,
+      "stock": 8,
+      "category": "Test",
+      "shippingProfile": "Standard",
+      "condition": "New",
+      "createdAt": "2026-05-15T13:07:24.644Z",
+      "updatedAt": "2026-05-15T13:07:58.731Z"
+    },
+    "responseData": {
+      "ebayStatus": "UPDATED",
+      "ebayListingId": "MOCK-EBAY-1",
+      "message": "Product listing was updated successfully on mock eBay service.",
+      "updatedData": {
+        "id": 1,
+        "sku": "TEST-DELETE-001",
+        "title": "Frontend Test Product Updated",
+        "description": "Updated from table inputs.",
+        "price": 39.99,
+        "stock": 8,
+        "category": "Test",
+        "shippingProfile": "Standard",
+        "condition": "New",
+        "createdAt": "2026-05-15T13:07:24.644Z",
+        "updatedAt": "2026-05-15T13:07:58.731Z"
+      },
+      "updatedAt": "2026-05-15T13:07:58.732Z"
+    },
+    "createdAt": "2026-05-15T13:07:58.732Z"
+  },
+  {
+    "id": "1778850489462",
+    "action": "DELETE_PRODUCT",
+    "status": "SUCCESS",
+    "requestData": {
+      "id": 1,
+      "sku": "TEST-DELETE-001",
+      "title": "Frontend Test Product Updated",
+      "description": "Updated from table inputs.",
+      "price": 39.99,
+      "stock": 8,
+      "category": "Test",
+      "shippingProfile": "Standard",
+      "condition": "New",
+      "createdAt": "2026-05-15T13:07:24.644Z",
+      "updatedAt": "2026-05-15T13:07:58.731Z"
+    },
+    "responseData": {
+      "ebayStatus": "DELETED",
+      "ebayListingId": "MOCK-EBAY-1",
+      "message": "Product listing was deleted successfully on mock eBay service.",
+      "deletedAt": "2026-05-15T13:08:09.462Z"
+    },
+    "createdAt": "2026-05-15T13:08:09.462Z"
+  },
+  {
+    "id": "1778850557090",
+    "action": "CREATE_PRODUCT",
+    "status": "SUCCESS",
+    "requestData": {
+      "id": 2,
+      "sku": "UI-CHECK-001",
+      "title": "UI Check Product",
+      "description": "Visible in editable table.",
+      "price": 25.5,
+      "stock": 4,
+      "category": "Demo",
+      "shippingProfile": "Standard",
+      "condition": "New",
+      "createdAt": "2026-05-15T13:09:17.090Z",
+      "updatedAt": "2026-05-15T13:09:17.090Z"
+    },
+    "responseData": {
+      "ebayStatus": "CREATED",
+      "ebayListingId": "MOCK-EBAY-1778850557090",
+      "message": "Product listing was created successfully on mock eBay service.",
+      "product": {
+        "id": 2,
+        "sku": "UI-CHECK-001",
+        "title": "UI Check Product",
+        "description": "Visible in editable table.",
+        "price": 25.5,
+        "stock": 4,
+        "category": "Demo",
+        "shippingProfile": "Standard",
+        "condition": "New",
+        "createdAt": "2026-05-15T13:09:17.090Z",
+        "updatedAt": "2026-05-15T13:09:17.090Z"
+      },
+      "createdAt": "2026-05-15T13:09:17.090Z"
+    },
+    "createdAt": "2026-05-15T13:09:17.090Z"
+  },
+  {
+    "id": "1779396088735",
+    "action": "CREATE_PRODUCT",
+    "status": "SUCCESS",
+    "requestData": {
+      "id": 1,
+      "sku": "sku",
+      "title": "şeyma",
+      "description": "she shot me down",
+      "price": 100000,
+      "stock": 10,
+      "imageUrl": "",
+      "category": "kadın",
+      "shippingProfile": "",
+      "condition": "new",
+      "createdAt": "2026-05-21T20:41:28.734Z",
+      "updatedAt": "2026-05-21T20:41:28.734Z"
+    },
+    "responseData": {
+      "ebayStatus": "CREATED",
+      "ebayListingId": "MOCK-EBAY-1779396088735",
+      "message": "Product listing was created successfully on mock eBay service.",
+      "product": {
+        "id": 1,
+        "sku": "sku",
+        "title": "şeyma",
+        "description": "she shot me down",
+        "price": 100000,
+        "stock": 10,
+        "imageUrl": "",
+        "category": "kadın",
+        "shippingProfile": "",
+        "condition": "new",
+        "createdAt": "2026-05-21T20:41:28.734Z",
+        "updatedAt": "2026-05-21T20:41:28.734Z"
+      },
+      "createdAt": "2026-05-21T20:41:28.735Z"
+    },
+    "createdAt": "2026-05-21T20:41:28.735Z"
+  },
+  {
+    "id": "1779396120115",
+    "action": "CREATE_PRODUCT",
+    "status": "SUCCESS",
+    "requestData": {
+      "id": 1,
+      "sku": "urun",
+      "title": "eklek",
+      "description": "descrition",
+      "price": 555,
+      "stock": 1,
+      "imageUrl": "",
+      "category": "",
+      "shippingProfile": "",
+      "condition": "New",
+      "createdAt": "2026-05-21T20:42:00.114Z",
+      "updatedAt": "2026-05-21T20:42:00.114Z"
+    },
+    "responseData": {
+      "ebayStatus": "CREATED",
+      "ebayListingId": "MOCK-EBAY-1779396120114",
+      "message": "Product listing was created successfully on mock eBay service.",
+      "product": {
+        "id": 1,
+        "sku": "urun",
+        "title": "eklek",
+        "description": "descrition",
+        "price": 555,
+        "stock": 1,
+        "imageUrl": "",
+        "category": "",
+        "shippingProfile": "",
+        "condition": "New",
+        "createdAt": "2026-05-21T20:42:00.114Z",
+        "updatedAt": "2026-05-21T20:42:00.114Z"
+      },
+      "createdAt": "2026-05-21T20:42:00.114Z"
+    },
+    "createdAt": "2026-05-21T20:42:00.115Z"
+  },
+  {
+    "id": "1779398572638",
+    "action": "CREATE_PRODUCT",
+    "status": "SUCCESS",
+    "requestData": {
+      "id": 1,
+      "sku": "şeyma",
+      "title": "taş",
+      "description": "oe",
+      "price": 0.02,
+      "stock": 3,
+      "imageUrl": "",
+      "category": "şeyma",
+      "shippingProfile": "",
+      "condition": "new",
+      "createdAt": "2026-05-21T21:22:52.637Z",
+      "updatedAt": "2026-05-21T21:22:52.637Z"
+    },
+    "responseData": {
+      "ebayStatus": "CREATED",
+      "ebayListingId": "MOCK-EBAY-1779398572637",
+      "message": "Product listing was created successfully on mock eBay service.",
+      "product": {
+        "id": 1,
+        "sku": "şeyma",
+        "title": "taş",
+        "description": "oe",
+        "price": 0.02,
+        "stock": 3,
+        "imageUrl": "",
+        "category": "şeyma",
+        "shippingProfile": "",
+        "condition": "new",
+        "createdAt": "2026-05-21T21:22:52.637Z",
+        "updatedAt": "2026-05-21T21:22:52.637Z"
+      },
+      "createdAt": "2026-05-21T21:22:52.637Z"
+    },
+    "createdAt": "2026-05-21T21:22:52.638Z"
+  },
+  {
+    "id": "1779398831142",
+    "action": "CREATE_PRODUCT",
+    "status": "SUCCESS",
+    "requestData": {
+      "id": 1,
+      "sku": "TEST-001",
+      "title": "Test Product",
+      "description": "Frontend control test product.",
+      "price": 50,
+      "stock": 3,
+      "imageUrl": "https://example.com/test.jpg",
+      "category": "Test",
+      "shippingProfile": "Standard",
+      "condition": "New",
+      "createdAt": "2026-05-21T21:27:11.141Z",
+      "updatedAt": "2026-05-21T21:27:11.141Z"
+    },
+    "responseData": {
+      "ebayStatus": "CREATED",
+      "ebayListingId": "MOCK-EBAY-1779398831141",
+      "message": "Product listing was created successfully on mock eBay service.",
+      "product": {
+        "id": 1,
+        "sku": "TEST-001",
+        "title": "Test Product",
+        "description": "Frontend control test product.",
+        "price": 50,
+        "stock": 3,
+        "imageUrl": "https://example.com/test.jpg",
+        "category": "Test",
+        "shippingProfile": "Standard",
+        "condition": "New",
+        "createdAt": "2026-05-21T21:27:11.141Z",
+        "updatedAt": "2026-05-21T21:27:11.141Z"
+      },
+      "createdAt": "2026-05-21T21:27:11.141Z"
+    },
+    "createdAt": "2026-05-21T21:27:11.142Z"
+  }
+]

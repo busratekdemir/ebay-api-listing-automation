@@ -1,0 +1,184 @@
+{
+  "products": [
+    {
+      "id": "1779404085922",
+      "sku": "IPH15-BLACK-128",
+      "title": "Apple iPhone 15 128GB Black",
+      "description": "Apple iPhone 15 128GB Black modeli, güçlü performansı, gelişmiş kamera sistemi ve şık tasarımıyla günlük kullanım için idealdir. Ürün sıfırdır, orijinal kutusunda gönderilecektir. Hızlı kargo ve güvenli paketleme sağlanır.",
+      "price": 799,
+      "stock": 12,
+      "imageUrl": "https://store.storeimages.cdn-apple.com/4982/as-images.apple.com/is/iphone-15-finish-select-202309-6-1inch-black",
+      "category": "Electronics > Cell Phones & Smartphones",
+      "shippingProfile": "Standard Shipping",
+      "condition": "New",
+      "createdAt": "2026-05-21T22:54:45.922Z",
+      "updatedAt": "2026-05-21T22:54:45.922Z"
+    }
+  ],
+  "logs": [
+    {
+      "id": "1779399028138",
+      "action": "CREATE_PRODUCT",
+      "status": "SUCCESS",
+      "requestData": {
+        "id": "1779399028136",
+        "sku": "TEST-001",
+        "title": "Test Product",
+        "description": "Frontend control test product.",
+        "price": 50,
+        "stock": 3,
+        "imageUrl": "https://example.com/test.jpg",
+        "category": "Test",
+        "shippingProfile": "Standard",
+        "condition": "New",
+        "createdAt": "2026-05-21T21:30:28.136Z",
+        "updatedAt": "2026-05-21T21:30:28.138Z"
+      },
+      "responseData": {
+        "message": "Product created successfully.",
+        "mockEbayStatus": "CREATED"
+      },
+      "createdAt": "2026-05-21T21:30:28.138Z"
+    },
+    {
+      "id": "1779399609610",
+      "action": "CREATE_PRODUCT",
+      "status": "SUCCESS",
+      "requestData": {
+        "id": "1779399609609",
+        "sku": "şeyma",
+        "title": "ürün",
+        "description": "description",
+        "price": 0.05,
+        "stock": 2,
+        "imageUrl": "",
+        "category": "yyg",
+        "shippingProfile": "",
+        "condition": "new",
+        "createdAt": "2026-05-21T21:40:09.609Z",
+        "updatedAt": "2026-05-21T21:40:09.609Z"
+      },
+      "responseData": {
+        "message": "Product created successfully.",
+        "mockEbayStatus": "CREATED"
+      },
+      "createdAt": "2026-05-21T21:40:09.610Z"
+    },
+    {
+      "id": "1779399614809",
+      "action": "UPDATE_PRODUCT",
+      "status": "SUCCESS",
+      "requestData": {
+        "productId": "1779399028136",
+        "updatedData": {
+          "sku": "TEST-001",
+          "title": "Test Product",
+          "description": "Frontend control test product.",
+          "price": 50,
+          "stock": 3
+        }
+      },
+      "responseData": {
+        "message": "Product updated successfully.",
+        "mockEbayStatus": "UPDATED"
+      },
+      "createdAt": "2026-05-21T21:40:14.809Z"
+    },
+    {
+      "id": "1779399618332",
+      "action": "UPDATE_PRODUCT",
+      "status": "SUCCESS",
+      "requestData": {
+        "productId": "1779399028136",
+        "updatedData": {
+          "sku": "TEST-001",
+          "title": "Test Product",
+          "description": "Frontend control test product.",
+          "price": 50,
+          "stock": 6
+        }
+      },
+      "responseData": {
+        "message": "Product updated successfully.",
+        "mockEbayStatus": "UPDATED"
+      },
+      "createdAt": "2026-05-21T21:40:18.332Z"
+    },
+    {
+      "id": "1779399621705",
+      "action": "DELETE_PRODUCT",
+      "status": "SUCCESS",
+      "requestData": {
+        "productId": "1779399028136",
+        "deletedProduct": {
+          "id": "1779399028136",
+          "sku": "TEST-001",
+          "title": "Test Product",
+          "description": "Frontend control test product.",
+          "price": 50,
+          "stock": 6,
+          "imageUrl": "https://example.com/test.jpg",
+          "category": "Test",
+          "shippingProfile": "Standard",
+          "condition": "New",
+          "createdAt": "2026-05-21T21:30:28.136Z",
+          "updatedAt": "2026-05-21T21:40:18.331Z"
+        }
+      },
+      "responseData": {
+        "message": "Product deleted successfully."
+      },
+      "createdAt": "2026-05-21T21:40:21.705Z"
+    },
+    {
+      "id": "1779402919664",
+      "action": "DELETE_PRODUCT",
+      "status": "SUCCESS",
+      "requestData": {
+        "productId": "1779399609609",
+        "deletedProduct": {
+          "id": "1779399609609",
+          "sku": "şeyma",
+          "title": "ürün",
+          "description": "description",
+          "price": 0.05,
+          "stock": 2,
+          "imageUrl": "",
+          "category": "yyg",
+          "shippingProfile": "",
+          "condition": "new",
+          "createdAt": "2026-05-21T21:40:09.609Z",
+          "updatedAt": "2026-05-21T21:40:09.609Z"
+        }
+      },
+      "responseData": {
+        "message": "Product deleted successfully."
+      },
+      "createdAt": "2026-05-21T22:35:19.664Z"
+    },
+    {
+      "id": "1779404085924",
+      "action": "CREATE_PRODUCT",
+      "status": "SUCCESS",
+      "requestData": {
+        "id": "1779404085922",
+        "sku": "IPH15-BLACK-128",
+        "title": "Apple iPhone 15 128GB Black",
+        "description": "Apple iPhone 15 128GB Black modeli, güçlü performansı, gelişmiş kamera sistemi ve şık tasarımıyla günlük kullanım için idealdir. Ürün sıfırdır, orijinal kutusunda gönderilecektir. Hızlı kargo ve güvenli paketleme sağlanır.",
+        "price": 799,
+        "stock": 12,
+        "imageUrl": "https://store.storeimages.cdn-apple.com/4982/as-images.apple.com/is/iphone-15-finish-select-202309-6-1inch-black",
+        "category": "Electronics > Cell Phones & Smartphones",
+        "shippingProfile": "Standard Shipping",
+        "condition": "New",
+        "createdAt": "2026-05-21T22:54:45.922Z",
+        "updatedAt": "2026-05-21T22:54:45.922Z"
+      },
+      "responseData": {
+        "message": "Product created successfully.",
+        "mockEbayStatus": "CREATED"
+      },
+      "createdAt": "2026-05-21T22:54:45.924Z"
+    }
+  ]
+}
